@@ -1,0 +1,8 @@
+node_modules
+dist
+.secrets
+*.log
+.DS_Store
+Thumbs.db
+verify-screenshots
+tsconfig.tsbuildinfo
