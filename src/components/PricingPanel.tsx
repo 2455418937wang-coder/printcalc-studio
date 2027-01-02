@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Calculator, Check, ChevronDown, ChevronUp, Copy, Plus, Trash2, Truck } from 'lucide-react';
-import { PRICING_PRESETS } from '../config/commerce';
+import { Calculator, Check, ChevronDown, ChevronUp, Copy, ExternalLink, Plus, Trash2, Truck } from 'lucide-react';
+import { COMMERCE_CONFIG, PRICING_PRESETS } from '../config/commerce';
 import { BINDING_OPTIONS, formatMoney, formatQuoteText } from '../lib/pricing';
 import type { BindingType, NUpMode, PricingConfig, QuoteResult } from '../types/print';
 
@@ -296,6 +296,16 @@ export function PricingPanel({
         {copied ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
         <span>{copied ? '已复制核算报价单' : '一键复制报价单（可直接发给客服核价）'}</span>
       </button>
+
+      <a
+        href={COMMERCE_CONFIG.printServiceXianyuUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-lg bg-[#0F766E] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#0D655E]"
+      >
+        <span>直接去闲鱼「一毛快印」发文件下单（80g纸 0.1元/张 · 满20包邮）</span>
+        <ExternalLink className="h-3.5 w-3.5 shrink-0" />
+      </a>
 
       {/* Advanced Custom Pricing & Tiers */}
       <button

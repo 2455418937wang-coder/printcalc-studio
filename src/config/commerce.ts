@@ -5,6 +5,7 @@ export const COMMERCE_CONFIG = {
   ifdianUrl: 'https://ifdian.net/item/b330d68c04ca11f2833e525400c8052f',
   ifdianCreatorUrl: 'https://ifdian.net/a/mocard',
   xianyuUrl: 'https://www.goofish.com/item?id=1110698019365',
+  printServiceXianyuUrl: 'https://www.goofish.com/item?id=1114365576379',
   mocardSiteUrl: 'https://2455418937wang-coder.github.io/mocard/',
   pricing: {
     ifdianPrice: '¥19.9',
